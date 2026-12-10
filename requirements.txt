@@ -1,0 +1,5 @@
+streamlit>=1.40
+pandas
+pillow
+psycopg2-binary
+supabase

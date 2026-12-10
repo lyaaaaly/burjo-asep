@@ -1,0 +1,7 @@
+.streamlit/secrets.toml
+data/
+venv/
+__pycache__/
+*.pyc
+migrate.py
+migrate_images.py
